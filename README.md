@@ -4,8 +4,6 @@ A Python demo of how an AI agent can use two types of human-like memory: **episo
 
 **Tech stack:** Python, Jupyter / Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chizhenn/simple-ai-agent-memory/blob/main/Simple_Memory_Model_in_an_AI_Agent.ipynb)
-
 ## How It Works
 - **`Memory` class:** stores episodes in a list and facts in a dictionary with normalised keys.
 - **`simple_agent()`:** answers questions such as "capital of France" and asks to be taught when it doesn't know.
