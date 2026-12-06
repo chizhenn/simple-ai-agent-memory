@@ -18,4 +18,4 @@ Agent: beijing
 ```
 
 ## Run
-Open the Jupyter and run the cells in order.
+Open the notebook in Google Colab or Jupyter and run the cells in order.
